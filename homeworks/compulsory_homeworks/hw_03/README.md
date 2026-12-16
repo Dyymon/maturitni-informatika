@@ -8,7 +8,7 @@
   - You can use the `matrix_operations_test.py` to test your result
   - **!!YOU ARE ALLOWED TO USE ONLY PYTHON BASIC LIBRARIES!!**
   - **!!ASSIGNMENTS ARE ACCEPTED ONLY IN PYTHON CODE!!**
-  - **DEADLINE: 5.11 16:00**
+  - **DEADLINE: 20.1 16:00**
 
 ## example for add_matrix()
 ```
